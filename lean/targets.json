@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "5527f6f8895361b15f95d707d099ddf9d5c69f27fc4fd877eeb630d8b4136d2c",
-      "source": {
-        "revision": "c321fa5fed597c076f0f066ac5e03fc285adceb0",
-        "path": "README.md",
-        "sha256": "ea167cc876bf29d77c7d8d6187505bdf5addf0e4006538262a8cce67bfb6b731",
-        "authors": [
-          "Serhat Güven"
-        ],
-        "locator": "Comments, conjecture below one billion, line 6",
-        "prior_credit": "Serhat Güven supplied the list and the cutoff in revision eight of OEIS A401805."
-      },
       "reading": {
         "en": {
           "statement": "For each natural number $p<10^9$, the number $p$ is on the twelve-element list exactly when it is a prime congruent to $1$ modulo $6$ without a lower-member representation.",
@@ -35,7 +23,43 @@
           "title": "十亿以下的较小孪生素数表示例外清单",
           "value": "核验原文明确上界内的完整例外清单。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The cutoff itself is excluded. Zero and one are allowed inputs and neither is prime or listed.",
+        "correspondence": {
+          "conclusion": "Being a prime in the specified congruence class with no lower twin representation is equivalent to membership in the fixed list.",
+          "correspondence": "Every natural number strictly below one billion, with no extra primality assumption before the equivalence. The upper cutoff restricts both directions. Primality and the congruence remain inside the left conjunction.",
+          "definitions": "The representation requires a positive index, a prime and its prime successor at distance two. The finite list contains the twelve recorded entries.",
+          "hypotheses": "The upper cutoff restricts both directions. Primality and the congruence remain inside the left conjunction.",
+          "reviewer": "site-review-_EIC8uV3rQXlPrDRv-_L7sKy-6Pb1C8v0qaXaWKwS3k",
+          "scope": "Serhat Güven specifies both the data and the conjectural cutoff at A401805. No claim is made at or beyond the cutoff.",
+          "source_statement": "For each natural number $p<10^9$, the number $p$ is on the twelve-element list exactly when it is a prime congruent to $1$ modulo $6$ without a lower-member representation."
+        },
+        "dependencies": "Only natural arithmetic, primality and literal list membership are used. No search outcome is assumed.",
+        "domains": "Every natural number strictly below one billion, with no extra primality assumption before the equivalence.",
+        "evidence": {
+          "audit_sha256": "ad8fd793d734bbfe5de16522843764ed0afe34deda9672dfc134ab1bacfe5ee0",
+          "owner_pull_request": 1,
+          "proposal_sha256": "bf08ea27a5fb6ce9f6ffd5e81a66846cfef06f2f10ecb69a9aab95b3db602580"
+        },
+        "nonvacuity": "The prime seven is one modulo six and below the cutoff. Its representation uses one and the smaller twin prime five.",
+        "preparer": "site-publication-c321fa5fed597c076f0f066ac5e03fc285adceb0",
+        "reviewer": "site-review-_EIC8uV3rQXlPrDRv-_L7sKy-6Pb1C8v0qaXaWKwS3k",
+        "source_sha256": "ea167cc876bf29d77c7d8d6187505bdf5addf0e4006538262a8cce67bfb6b731",
+        "target_digest": "5527f6f8895361b15f95d707d099ddf9d5c69f27fc4fd877eeb630d8b4136d2c"
+      },
+      "source": {
+        "authors": [
+          "Serhat Güven"
+        ],
+        "locator": "Comments, conjecture below one billion, line 6",
+        "path": "README.md",
+        "prior_credit": "Serhat Güven supplied the list and the cutoff in revision eight of OEIS A401805.",
+        "revision": "c321fa5fed597c076f0f066ac5e03fc285adceb0",
+        "sha256": "ea167cc876bf29d77c7d8d6187505bdf5addf0e4006538262a8cce67bfb6b731"
+      },
+      "state": "ready",
+      "target_digest": "5527f6f8895361b15f95d707d099ddf9d5c69f27fc4fd877eeb630d8b4136d2c"
     }
   }
 }
