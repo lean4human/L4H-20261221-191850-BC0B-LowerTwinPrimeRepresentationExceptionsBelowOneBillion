@@ -1,3 +1,19 @@
+# Completeness of the lower twin prime exception list below one billion
+
+## Original statement
+
+For each natural number $p<10^9$, the number $p$ is on the twelve-element list exactly when it is a prime congruent to $1$ modulo $6$ without a lower-member representation.
+
+## Source or original work
+
+Serhat Güven, OEIS A401805, revision eight, November 2026.
+
+## Definitions and assumptions
+
+A lower-member representation has positive $k$ and primes $q$ and $q+2$, with $p=k(k+1)+q$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
