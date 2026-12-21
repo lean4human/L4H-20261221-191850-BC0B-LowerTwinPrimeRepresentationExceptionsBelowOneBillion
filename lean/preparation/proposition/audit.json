@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The cutoff itself is excluded. Zero and one are allowed inputs and neither is prime or listed.",
+      "clause": "scope",
+      "conclusion": "Being a prime in the specified congruence class with no lower twin representation is equivalent to membership in the fixed list.",
+      "definitions": "The representation requires a positive index, a prime and its prime successor at distance two. The finite list contains the twelve recorded entries.",
+      "dependencies": "Only natural arithmetic, primality and literal list membership are used. No search outcome is assumed.",
+      "hypotheses": "The upper cutoff restricts both directions. Primality and the congruence remain inside the left conjunction.",
+      "nonvacuity": "The prime seven is one modulo six and below the cutoff. Its representation uses one and the smaller twin prime five.",
+      "quantifiers": "Every natural number strictly below one billion, with no extra primality assumption before the equivalence.",
+      "scope_and_credit": "Serhat Güven specifies both the data and the conjectural cutoff at A401805. No claim is made at or beyond the cutoff.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "bf08ea27a5fb6ce9f6ffd5e81a66846cfef06f2f10ecb69a9aab95b3db602580",
+  "repository": "lean4human/L4H-20261221-191850-BC0B-LowerTwinPrimeRepresentationExceptionsBelowOneBillion",
+  "reviewer_operation": "site-review-_EIC8uV3rQXlPrDRv-_L7sKy-6Pb1C8v0qaXaWKwS3k",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Serhat Güven specifies both the data and the conjectural cutoff at A401805. No claim is made at or beyond the cutoff. Every natural number strictly below one billion, with no extra primality assumption before the equivalence. Being a prime in the specified congruence class with no lower twin representation is equivalent to membership in the fixed list. The cutoff itself is excluded. Zero and one are allowed inputs and neither is prime or listed.",
+  "source_digest": "ea167cc876bf29d77c7d8d6187505bdf5addf0e4006538262a8cce67bfb6b731",
+  "target_id": "proposition"
+}
