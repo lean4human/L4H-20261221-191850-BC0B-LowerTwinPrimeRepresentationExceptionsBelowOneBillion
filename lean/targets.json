@@ -9,5 +9,33 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261221-191850-BC0B-LowerTwinPrimeRepresentationExceptionsBelowOneBillion",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5527f6f8895361b15f95d707d099ddf9d5c69f27fc4fd877eeb630d8b4136d2c",
+      "source": {
+        "revision": "c321fa5fed597c076f0f066ac5e03fc285adceb0",
+        "path": "README.md",
+        "sha256": "ea167cc876bf29d77c7d8d6187505bdf5addf0e4006538262a8cce67bfb6b731",
+        "authors": [
+          "Serhat Güven"
+        ],
+        "locator": "Comments, conjecture below one billion, line 6",
+        "prior_credit": "Serhat Güven supplied the list and the cutoff in revision eight of OEIS A401805."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each natural number $p<10^9$, the number $p$ is on the twelve-element list exactly when it is a prime congruent to $1$ modulo $6$ without a lower-member representation.",
+          "title": "Completeness of the lower twin prime exception list below one billion",
+          "value": "Certify the finite list over the exact cutoff stated in the source."
+        },
+        "zh": {
+          "statement": "对每个自然数 $p<10^9$，$p$ 属于十二项清单，当且仅当它是模 $6$ 余 $1$ 且没有较小成员表示的素数。",
+          "title": "十亿以下的较小孪生素数表示例外清单",
+          "value": "核验原文明确上界内的完整例外清单。"
+        }
+      }
+    }
+  }
 }
